@@ -1,5 +1,24 @@
 # Change log
 
+## 2026-11-30 — LJÓMA registered (PKPilot0021)
+
+- `data/apps.json`: new entry `ljoma` — LJÓMA, category `Photo`, version `v1.0.0-rc2`,
+  release state `preview`, launch `https://hyangdan2.github.io/PKPilot0021/`,
+  repository `HyangDan2/PKPilot0021`, sort order 38, home page
+  `https://hyangdan2.github.io/` and contact `hyperdimensionaldesignlab@gmail.com`.
+  The launch URL serves the studio's static build from the new `gh-pages` branch of
+  PKPilot0021 (`main` was created at `512bd54`; `dist/` is git-ignored, so `main`
+  cannot serve it).
+- `assets/apps/ljoma.jpg` (960×540) is a 16:9 crop of a capture of the live launch
+  URL; `assets/apps/ljoma-symbol.svg` is the studio's own favicon, unchanged.
+- Release line: `v1.0.0-rc2` is a release candidate, so the card reads `Preview build`
+  and links the published artefacts — release notes
+  (`…/releases/tag/v1.0.0-rc2`) and the portable ZIP
+  (`…/releases/download/v1.0.0-rc2/ljoma-1.0.0-rc2.zip`). No `v1.0.0` tag exists yet.
+- `docs/onboarding/ljoma.md`: what was verified on the live URL, and what was not —
+  MP4 export needs the local companion and was not exercised from the hosted page;
+  macOS/Windows remain untested; PKPilot0021 has no CI.
+
 ## 2026-11-28 — Statelia v1.0.0 published: the card goes stable
 
 - `data/apps.json`: `statelia` moves from `preview` to `stable` now that the release

@@ -137,6 +137,35 @@
       "evidencePath": "docs/onboarding/markdown-viewer.md"
     },
     {
+      "id": "ljoma",
+      "title": "LJÓMA",
+      "subtitle": "Music visualization and playlist video studio.",
+      "description": "A studio for YouTube-ready playlist videos: nine visualizers, eight templates, LRC lyrics, background pictures and looping video, layered scenes. The studio runs in the browser and the MP4, thumbnail, chapters and description are rendered by a local companion — the music never leaves the machine.",
+      "category": "Photo",
+      "tags": [
+        "Music Visualization",
+        "Playlist Video",
+        "Local Rendering"
+      ],
+      "symbol": "assets/apps/ljoma-symbol.svg",
+      "version": "v1.0.0-rc2",
+      "releaseState": "preview",
+      "releaseNote": "Release candidate — MP4 export uses the local FFmpeg companion; macOS and Windows are untested.",
+      "releaseUrl": "https://github.com/HyangDan2/PKPilot0021/releases/tag/v1.0.0-rc2",
+      "downloadUrl": "https://github.com/HyangDan2/PKPilot0021/releases/download/v1.0.0-rc2/ljoma-1.0.0-rc2.zip",
+      "thumbnail": "assets/apps/ljoma.jpg",
+      "thumbnailAlt": "LJÓMA studio: a violet-to-cyan spectrum rising across a gradient preview, beside the media library with one Red Danube track and the layer inspector.",
+      "launchUrl": "https://hyangdan2.github.io/PKPilot0021/",
+      "homepageUrl": "https://hyangdan2.github.io/",
+      "contactEmail": "hyperdimensionaldesignlab@gmail.com",
+      "repositoryUrl": "https://github.com/HyangDan2/PKPilot0021",
+      "status": "published",
+      "sortOrder": 38,
+      "updatedAt": "2026-11-30",
+      "imageKind": "screenshot",
+      "evidencePath": "docs/onboarding/ljoma.md"
+    },
+    {
       "id": "machine-learning-lab",
       "title": "Machine Learning Lab",
       "subtitle": "Learn by experiment.",
