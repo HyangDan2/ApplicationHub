@@ -106,6 +106,18 @@ test('Statelia v1.0.0 is a stable release with its own release and download URLs
   }
 });
 
+test('LJÓMA v1.0.0 is a stable release with its own release and download URLs', () => {
+  const ljoma = catalog.apps.find(app => app.id === 'ljoma');
+  assert.ok(ljoma, 'ljoma is registered');
+  assert.equal(ljoma.version, 'v1.0.0');
+  assert.equal(ljoma.releaseState, 'stable');
+  assert.match(ljoma.releaseNote, /v1\.0\.0 is published/);
+  assert.equal(ljoma.releaseUrl, 'https://github.com/HyangDan2/PKPilot0021/releases/tag/v1.0.0');
+  assert.equal(ljoma.downloadUrl, 'https://github.com/HyangDan2/PKPilot0021/releases/download/v1.0.0/ljoma-1.0.0.zip');
+  assert.equal(ljoma.launchUrl, 'https://hyangdan2.github.io/PKPilot0021/');
+  assert.match(ljoma.description, /twelve visualizers/);
+});
+
 test('paths that escape the content directories are rejected', async () => {
   const temp = await fs.mkdtemp(path.join(os.tmpdir(), 'apphub-'));
   try {
