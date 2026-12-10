@@ -1,5 +1,23 @@
 # Change log
 
+## 2026-12-10 — Rúna registered (PKPilot0025)
+
+- `data/apps.json`: new entry `runa` — Rúna, category `Productivity`, version `v0.3.0`,
+  engine `LangGraph.js 1.7.7`, release state `preview`, launch
+  `https://hyangdan2.github.io/PKPilot0025/`, repository `HyangDan2/PKPilot0025`,
+  sort order 20 (the newest app leads the shelf).
+- `assets/apps/runa.jpg` (960×540) is a 16:9 crop of a capture of the live app
+  (`/PKPilot0025/app/?mode=mock`, mid-run on demo scenario M04 · Chart from CSV data);
+  `assets/apps/runa-symbol.svg` is the product's own light-theme mark, unchanged.
+- Release line: PKPilot0025 publishes no GitHub release and the product is on `0.x`, so the
+  card reads `v0.3.0`, `LangGraph.js 1.7.7`, `Preview build` and the note that the browser
+  build is live while no downloadable release exists. No `releaseUrl`/`downloadUrl`, so no
+  action row.
+- `index.html` + `scripts/build.mjs`: the hero mock's tally is now the published catalogue
+  size (`<!--APPS-COUNT-->`, 14 today) instead of a hand-kept `11 APPS`.
+- `docs/onboarding/runa.md`: what was verified on the live URL, and what was not — a real
+  provider run (needs the owner's key), Firefox/WebKit, and physical devices.
+
 ## 2026-11-30 — LJÓMA registered (PKPilot0021)
 
 - `data/apps.json`: new entry `ljoma` — LJÓMA, category `Photo`, version `v1.0.0-rc2`,

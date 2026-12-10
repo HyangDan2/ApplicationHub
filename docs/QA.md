@@ -221,3 +221,16 @@ Not verified here: physical iOS/Android devices, Safari and Firefox. The 1440×1
 - The merged branch `og/11-apps-share-card` was deleted from the remote after the merge.
 
 Not verified here: social-platform renderers (KakaoTalk, X, Slack, Facebook) were not exercised, and the preview caches of those platforms are outside this repository's control.
+
+## Hosted acceptance — 2026-12-10 (Rúna registered, 13 → 14 apps)
+
+- Release: push `cd7a1fd4b068a07b07e0fdf9fe1b88e68ed4fe94` to `main` (commit author `HD2 <chunxiang2022@gmail.com>`), [Actions run 48554313031](https://github.com/HyangDan2/ApplicationHub/actions/runs/48554313031) — `build` and `deploy` both succeeded; `pages_build_version` is `cd7a1fd…`, deployment reported success.
+- Local before the push: `npm run validate` → `Validated 14 apps (14 published).`; `npm test` → 11/11; `npm run test:e2e` → 22/22 Chromium checks (run with `--workers=1`: the sandbox crashed parallel targets, not a page defect — CI runs the same suite through `npm run verify` and passed); `npm run build` → `Built 14 published apps in dist/ (base /ApplicationHub/).`; `npm run check:links` → 31 external destinations HTTP 200.
+- Live `https://hyangdan2.github.io/ApplicationHub/` → HTTP 200. `/data/apps.json` serves the 14 published ids in order — `runa`, `midpoint`, `film-studio`, `shutterplate`, `dos-player`, `statelia`, `markdown-viewer`, `ljoma`, `machine-learning-lab`, `vektra-var`, `visna-sol`, `nordlys`, `saga-glitra`, `mynda-ljosa` — and `/release.json` reads `{"count":14}`.
+- Live `assets/apps/runa.jpg` → HTTP 200, 67,493 B, SHA-256 `d6389886f1bd582f8a37c0568795fded4d2968c33c4333197a826da1c6c4f3af`, identical to the committed file; `assets/apps/runa-symbol.svg` → HTTP 200, 384 B.
+- Chromium at 1440×1000 and 390×844 (is_mobile): 14 `.app-card` links, count badge `14`, hero mock `14 APPS`, no console error or page error. The `Rúna` card renders as the first card (`01`, `PRODUCTIVITY`) with the `Live UI` caption, symbol, `v0.3.0`, the four tags plus `Runs in browser`, the `LangGraph.js 1.7.7` / `Preview build` release line and `Open app ↗`.
+- Clicking the card navigated to `https://hyangdan2.github.io/PKPilot0025/` in the same tab; that page's title at arrival was `Rúna — Browser-Native AI Agent | HD2Lab`.
+- Shared navigation: the Apps dropdown on ApplicationHub and on Web-HQ (`https://hyangdan2.github.io/`, fetched at runtime by `nav-catalog.js`) both list `Rúna` first; no Web-HQ commit was needed, because `ApplicationHub/data/apps.json` is the single catalogue source for all six hubs.
+- Captures (workspace, not part of this repository): `downloads/application-hub-runa/applicationhub-desktop-1440.png`, `…-desktop-grid.png`, `…-desktop-apps-menu.png`, `…-runa-card-desktop.png`, `…-mobile-390.png`, `…-mobile-runa-in-grid.png`, `…-runa-card-mobile.png`, `…-runa-clickthrough.png`, `web-hq-apps-menu.png`.
+
+Not verified here: physical iOS/Android devices and Safari/Firefox (Firefox and WebKit are recorded as blocked in the product's own QA); a Rúna run against a real OpenAI-compatible provider (needs the owner's key).

@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "apps": [
     {
+      "id": "runa",
+      "title": "Rúna",
+      "subtitle": "A LangGraph agent, no server, no install.",
+      "description": "A real LangGraph.js agent that runs inside the browser tab: it picks its own tools, executes them, checkpoints every step and shows the run live — graph, timeline, tool trace, state. No agent server, no account; bring your own OpenAI-compatible key, or run twelve simulated demo scenarios without one.",
+      "category": "Productivity",
+      "tags": [
+        "LangGraph.js",
+        "Browser AI Agent",
+        "Local Workspace",
+        "Bring Your Own Key"
+      ],
+      "symbol": "assets/apps/runa-symbol.svg",
+      "version": "v0.3.0",
+      "engine": "LangGraph.js 1.7.7",
+      "releaseState": "preview",
+      "releaseNote": "v0.3.0 preview — the browser build is live; no downloadable release is published yet.",
+      "thumbnail": "assets/apps/runa.jpg",
+      "thumbnailAlt": "Rúna demo workspace: the M04 chart scenario mid-run — tool calls and the chart result in the conversation, workspace files left, the completed LangGraph and inspector right.",
+      "launchUrl": "https://hyangdan2.github.io/PKPilot0025/",
+      "repositoryUrl": "https://github.com/HyangDan2/PKPilot0025",
+      "status": "published",
+      "sortOrder": 20,
+      "updatedAt": "2026-12-10",
+      "imageKind": "screenshot",
+      "evidencePath": "docs/onboarding/runa.md"
+    },
+    {
       "id": "midpoint",
       "title": "Midpoint",
       "subtitle": "Fair meeting point finder.",

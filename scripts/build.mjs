@@ -194,7 +194,9 @@ const footer = `<footer class="shell site-footer">
 </footer>`;
 
 let home = await fs.readFile(path.join(root, 'index.html'), 'utf8');
-home = home.replace('<!--HEAD-->', head('./')).replace('<!--HEADER-->', header('./')).replace('<!--FOOTER-->', footer);
+// The hero mock's app tally is the published catalogue, never a hand-kept number.
+home = home.replace('<!--HEAD-->', head('./')).replace('<!--HEADER-->', header('./')).replace('<!--FOOTER-->', footer)
+  .replace('<!--APPS-COUNT-->', String(apps.length));
 await fs.writeFile(path.join(out, 'index.html'), home);
 
 const digest = createHash('sha256').update(JSON.stringify(publicApps)).digest('hex');
