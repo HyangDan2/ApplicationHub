@@ -38,7 +38,7 @@ function head(prefix) {
     `<title>${escapeHtml(title)}</title>`,
     `<meta name="description" content="${escapeHtml(description)}">`,
     '<meta property="og:type" content="website">',
-    '<meta property="og:site_name" content="ApplicationHub">',
+    '<meta property="og:site_name" content="HD2Lab · ApplicationHub">',
     `<meta property="og:title" content="${escapeHtml(title)}">`,
     `<meta property="og:description" content="${escapeHtml(description)}">`,
     origin ? `<link rel="canonical" href="${escapeHtml(origin)}">` : '',
