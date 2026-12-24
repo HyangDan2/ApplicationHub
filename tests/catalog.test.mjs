@@ -106,16 +106,14 @@ test('Statelia v1.0.0 is a stable release with its own release and download URLs
   }
 });
 
-test('LJÓMA v1.0.0 is a stable release with its own release and download URLs', () => {
-  const ljoma = catalog.apps.find(app => app.id === 'ljoma');
-  assert.ok(ljoma, 'ljoma is registered');
-  assert.equal(ljoma.version, 'v1.0.0');
-  assert.equal(ljoma.releaseState, 'stable');
-  assert.match(ljoma.releaseNote, /v1\.0\.0 is published/);
-  assert.equal(ljoma.releaseUrl, 'https://github.com/HyangDan2/PKPilot0021/releases/tag/v1.0.0');
-  assert.equal(ljoma.downloadUrl, 'https://github.com/HyangDan2/PKPilot0021/releases/download/v1.0.0/ljoma-1.0.0.zip');
-  assert.equal(ljoma.launchUrl, 'https://hyangdan2.github.io/PKPilot0021/');
-  assert.match(ljoma.description, /twelve visualizers/);
+test('SONALUX replaces LJÓMA and links only to its HD2Lab address', () => {
+  assert.ok(!catalog.apps.some(app => app.id === 'ljoma'));
+  const sonalux = catalog.apps.find(app => app.id === 'sonalux');
+  assert.ok(sonalux, 'sonalux is registered');
+  assert.equal(sonalux.launchUrl, 'https://hd2lab.duckdns.org/sonalux/');
+  assert.match(sonalux.releaseNote, /needs an HD2Lab account/);
+  // The repository is private, so the public card must not point into it.
+  assert.doesNotMatch(JSON.stringify(sonalux), /PKPilot0021|LJÓMA/);
 });
 
 test('paths that escape the content directories are rejected', async () => {

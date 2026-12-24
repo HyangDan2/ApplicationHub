@@ -164,33 +164,28 @@
       "evidencePath": "docs/onboarding/markdown-viewer.md"
     },
     {
-      "id": "ljoma",
-      "title": "LJÓMA",
+      "id": "sonalux",
+      "title": "SONALUX",
       "subtitle": "Music visualization and playlist video studio.",
-      "description": "A studio for YouTube-ready playlist videos: twelve visualizers (four V2.1 premium references, eight classic), eight templates, LRC lyrics, background pictures and video, layered scenes. The browser studio renders the MP4, chapters and description with a local companion — the music never leaves the machine.",
+      "description": "A studio for YouTube-ready playlist videos: music-reactive visualizers, templates, synced lyrics, cover layouts, and picture or video backgrounds. Pick tracks from the SONA library, edit in the browser, and let the HD2Lab server render the finished MP4.",
       "category": "Photo",
       "tags": [
         "Music Visualization",
         "Playlist Video",
-        "Local Rendering"
+        "Server Rendering"
       ],
-      "symbol": "assets/apps/ljoma-symbol.svg",
       "version": "v1.0.0",
-      "releaseState": "stable",
-      "releaseNote": "v1.0.0 is published — the studio opens in the browser; MP4 export uses the local FFmpeg companion, and macOS and Windows builds are untested.",
-      "releaseUrl": "https://github.com/HyangDan2/PKPilot0021/releases/tag/v1.0.0",
-      "downloadUrl": "https://github.com/HyangDan2/PKPilot0021/releases/download/v1.0.0/ljoma-1.0.0.zip",
-      "thumbnail": "assets/apps/ljoma.jpg",
-      "thumbnailAlt": "LJÓMA studio: a violet-to-cyan spectrum rising across a gradient preview, beside the media library with one Red Danube track and the layer inspector.",
-      "launchUrl": "https://hyangdan2.github.io/PKPilot0021/",
+      "releaseNote": "Opens on HD2Lab and needs an HD2Lab account.",
+      "thumbnail": "assets/apps/sonalux.jpg",
+      "thumbnailAlt": "SONALUX studio: a white mirrored spectrum over an aurora landscape, with the media library on the left, visualizer shapes on the right and the timeline below.",
+      "launchUrl": "https://hd2lab.duckdns.org/sonalux/",
       "homepageUrl": "https://hyangdan2.github.io/",
       "contactEmail": "hyperdimensionaldesignlab@gmail.com",
-      "repositoryUrl": "https://github.com/HyangDan2/PKPilot0021",
       "status": "published",
       "sortOrder": 38,
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-25",
       "imageKind": "screenshot",
-      "evidencePath": "docs/onboarding/ljoma.md"
+      "evidencePath": "docs/onboarding/sonalux.md"
     },
     {
       "id": "machine-learning-lab",

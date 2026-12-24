@@ -1,5 +1,12 @@
 # Change log
 
+## 2026-12-25 — LJÓMA becomes SONALUX
+
+- `data/apps.json`: entry `ljoma` is now `sonalux`, with a new screenshot and no symbol. It opens
+  `https://hd2lab.duckdns.org/sonalux/` and states that an HD2Lab account is needed.
+- Removed the repository, release and download links: the repository is private and its Pages site is offline.
+- `docs/onboarding/sonalux.md`: what was verified and what was not.
+
 ## 2026-12-10 — Rúna registered (PKPilot0025)
 
 - `data/apps.json`: new entry `runa` — Rúna, category `Productivity`, version `v0.3.0`,
