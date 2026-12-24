@@ -174,7 +174,6 @@
         "Playlist Video",
         "Server Rendering"
       ],
-      "symbol": "assets/apps/sonalux-symbol.svg",
       "version": "v1.0.0",
       "releaseNote": "Opens on HD2Lab and needs an HD2Lab account.",
       "thumbnail": "assets/apps/sonalux.jpg",
